@@ -7,6 +7,99 @@
 - 쓰는 법: 차시 페이지의 QR을 TV에 띄우면 학생이 휴대폰·태블릿 카메라로 바로 접속합니다. 로그인·설치 없음, 태블릿은 가로, 한 판 5~10분.
 - A 개념 체험: 개념을 직접 겪는 게임 / B 떠올리기 연습: 배운 개념을 칸에 나눠 담는 짧은 분류 게임.
 
+## 6-1 사회 (아이스크림미디어) 1. 평화 통일을 위한 노력, 민주화와 산업화
+
+- [1-1 분단으로 나타난 문제점 (교과서 13~14쪽)](https://wlfmghzm-dotcom.github.io/sahoe-game/lessons/6-1-1-1.html): 한반도 고민 상담소, 분단이 남긴 문제
+  - [한반도 고민 상담소](https://wlfmghzm-dotcom.github.io/sahoe-game/games/x1a1.html): A 개념 체험. 상담소에 온 손님의 고민 그림을 보고 분단이 만든 문제 도장을 찍어요. 이어서 같은 음식의 북한 말 이름표를 붙이고, 마지막엔 통일되면 그 고민이 어떻게 풀릴지 골라 붙여요.
+  - [분단이 남긴 문제](https://wlfmghzm-dotcom.github.io/sahoe-game/games/x1b1.html): B 떠올리기 연습. 분단으로 생긴 일을 가족의 아픔, 전쟁 긴장, 생활 차이 칸에 나눠 담아요.
+- [1-2 분단의 아픔이 담긴 장소 (교과서 15~17쪽)](https://wlfmghzm-dotcom.github.io/sahoe-game/lessons/6-1-1-2.html): 평화 답사 지도, 아픔이 담긴 장소
+  - [평화 답사 지도](https://wlfmghzm-dotcom.github.io/sahoe-game/games/x1a2.html): A 개념 체험. 단서 카드의 사연(그림과 낱말)을 보고 휴전선·아바이 마을·백마고지 전적지·장사 상륙 작전 전승 기념관, 평화의 장소가 된 DMZ 평화의 길·오산 죽미령 평화 공원 가운데 알맞은 장소를 골라 답사 지도에 놓아요. 마지막엔 비무장 지대 단면에서 무기·야생 동물·관람객이 갈 곳을 골라요.
+  - [아픔이 담긴 장소](https://wlfmghzm-dotcom.github.io/sahoe-game/games/x1b2.html): B 떠올리기 연습. 장소 카드를 전쟁의 흔적, 분단의 아픔, 평화의 장소 칸에 나눠 담아요.
+- [1-3 평화 통일을 위한 노력 (교과서 18~25쪽)](https://wlfmghzm-dotcom.github.io/sahoe-game/lessons/6-1-1-3.html): 평화 다리 잇기, 통일을 위한 노력
+  - [평화 다리 잇기](https://wlfmghzm-dotcom.github.io/sahoe-game/games/x1a3.html): A 개념 체험. 남과 북 사이에 다리를 한 칸씩 놓아요. 정상 회담·금강산 관광·공동 발굴·단일팀 같은 노력 카드를 알맞은 분야 줄(정치·경제·사회·문화·체육)의 구멍에 놓고, 우리가 할 수 있는 일은 '우리' 줄에 놓아요. 남는 카드도 있어 잘 골라야 해요.
+  - [통일을 위한 노력](https://wlfmghzm-dotcom.github.io/sahoe-game/games/x1b3.html): B 떠올리기 연습. 남북이 함께한 일을 정치 합의, 경제 협력, 문화·체육 칸에 나눠 담아요.
+- [2-1 4·19 혁명 (교과서 29~30쪽)](https://wlfmghzm-dotcom.github.io/sahoe-game/lessons/6-1-1-4.html): 4·19 기록관, 4·19 혁명 순서
+  - [4·19 기록관](https://wlfmghzm-dotcom.github.io/sahoe-game/games/x1a4.html): A 개념 체험. 1960년 봄의 기록 카드를 모아요. 투표 장면이 부정 선거의 증거인지 공정한 투표인지 가르고, 사건을 바로 앞 원인과 바로 뒤 결과로 이은 뒤, 교과서 날짜 띠의 빈칸을 채워요.
+  - [4·19 혁명 순서](https://wlfmghzm-dotcom.github.io/sahoe-game/games/x1b4.html): B 떠올리기 연습. 4·19 혁명 카드를 원인, 시민의 행동, 결과 칸에 나눠 담아요.
+- [2-2 5·18 민주화 운동 (교과서 31~33쪽)](https://wlfmghzm-dotcom.github.io/sahoe-game/lessons/6-1-1-5.html): 오월의 진실 퍼즐, 5·18 누가 했을까
+  - [오월의 진실 퍼즐](https://wlfmghzm-dotcom.github.io/sahoe-game/games/x1a5.html): A 개념 체험. 흩어진 기록 조각을 끌어 1980년 5월 광주에서 일어난 일을 맞춰요. 일어난 차례를 잇고, 막힌 것과 남긴 기록을 가르고, 누가 한 일인지 찾아 진실을 세계에 알려요.
+  - [5·18 누가 했을까](https://wlfmghzm-dotcom.github.io/sahoe-game/games/x1b5.html): B 떠올리기 연습. 5·18 민주화 운동 때 있었던 일을 누가 했는지 세 칸에 나눠 담아요.
+- [2-3 6월 민주 항쟁 (교과서 34~36쪽)](https://wlfmghzm-dotcom.github.io/sahoe-game/lessons/6-1-1-6.html): 우리 손으로 뽑아요, 6월 민주 항쟁 전과 뒤
+  - [우리 손으로 뽑아요](https://wlfmghzm-dotcom.github.io/sahoe-game/games/x1a6.html): A 개념 체험. 투표소 표지판(간선제·직선제·마을 대표 선거)을 보고 사람을 투표함이나 지켜보는 자리로 보내고, 1987년 사건 카드를 일어난 순서대로 이어요. 누가 대표를 뽑는지가 어떻게 바뀌었는지 직접 겪어요.
+  - [6월 민주 항쟁 전과 뒤](https://wlfmghzm-dotcom.github.io/sahoe-game/games/x1b6.html): B 떠올리기 연습. 6월 민주 항쟁 카드를 항쟁 전, 항쟁 때, 항쟁 뒤 칸에 나눠 담아요.
+- [2-4 우리나라 산업의 발달 과정 (교과서 37~39쪽)](https://wlfmghzm-dotcom.github.io/sahoe-game/lessons/6-1-1-7.html): 시대별 공장 짓기, 산업 발달 시대
+  - [시대별 공장 짓기](https://wlfmghzm-dotcom.github.io/sahoe-game/games/x1a7.html): A 개념 체험. 밀가루·신발·철강·자동차 같은 물건 카드를 그 산업이 발달한 시대(1950~1980년대) 땅에 끌어 놓아 공장을 돌려요. 시대마다 가진 것(원조 물자·많은 일손·공업 단지·기술 개발)을 보고 고르고, 마지막엔 연도만 보고 연표를 완성해요.
+  - [산업 발달 시대](https://wlfmghzm-dotcom.github.io/sahoe-game/games/x1b7.html): B 떠올리기 연습. 산업 발달 카드를 1960년대, 1970년대, 1980년대 칸에 나눠 담아요.
+- [2-5 산업화로 달라진 생활 모습 (교과서 40~42쪽)](https://wlfmghzm-dotcom.github.io/sahoe-game/lessons/6-1-1-8.html): 달라진 생활 사진첩, 달라진 생활
+  - [달라진 생활 사진첩](https://wlfmghzm-dotcom.github.io/sahoe-game/games/x1a8.html): A 개념 체험. 빛바랜 옛 사진 속 어려움(살 곳 없는 가족·붐비는 출근길·손빨래…)을 보고 아파트 단지·지하철·고속 국도·가전제품 같은 알맞은 것을 놓아 사진을 오늘 모습으로 바꿔요. 마지막엔 달동네·농촌 인구 감소·긴 노동 같은 산업화의 그늘이 생긴 곳을 골라요.
+  - [달라진 생활](https://wlfmghzm-dotcom.github.io/sahoe-game/games/x1b8.html): B 떠올리기 연습. 산업화로 달라진 생활 카드를 나아진 점과 생긴 문제 칸에 나눠 담아요.
+
+## 6-1 사회 (아이스크림미디어) 2. 민주주의와 시민 참여
+
+- [1-1 민주주의에서 선거란 (교과서 59~60쪽)](https://wlfmghzm-dotcom.github.io/sahoe-game/lessons/6-1-2-1.html): 우리 마을 대표 뽑기, 선거에서 누가 할까
+  - [우리 마을 대표 뽑기](https://wlfmghzm-dotcom.github.io/sahoe-game/games/x2a1.html): A 개념 체험. 주민이 다 모일 수 없는 마을에서, 동네마다 가장 많이 바라는 것을 전할 대표를 회의에 보내요. 이어서 주민의 표를 공약이 맞는 후보의 투표함에 넣어 대표를 뽑고, 18세가 안 된 주민은 아직 투표하지 않도록 가려요.
+  - [선거에서 누가 할까](https://wlfmghzm-dotcom.github.io/sahoe-game/games/x2b1.html): B 떠올리기 연습. 선거 장면 카드를 유권자, 후보자, 선거 관리 위원회 칸에 나눠 담아요.
+- [1-2 선거가 중요한 까닭 (교과서 61~63쪽)](https://wlfmghzm-dotcom.github.io/sahoe-game/lessons/6-1-2-2.html): 한 표로 바뀌는 우리 구, 선거가 바꾼 것
+  - [한 표로 바뀌는 우리 구](https://wlfmghzm-dotcom.github.io/sahoe-game/games/x2a2.html): A 개념 체험. 우리 구의 문제(위험한 길·배울 곳 부족·텅 빈 공장)를 보고 대표가 할 일을 알맞은 곳에 놓아 구를 바꿔요. 이어서 우리 구 문제를 풀 약속을 한 후보에게 도장을 찍고, 표가 같을 때 내 한 표로 결과가 바뀌는 것을 봐요.
+  - [선거가 바꾼 것](https://wlfmghzm-dotcom.github.io/sahoe-game/games/x2b2.html): B 떠올리기 연습. 선거 뒤에 생긴 일 카드를 좋은 변화, 나쁜 결과, 한 표의 힘 칸에 나눠 담아요.
+- [1-3 선거 과정과 선거 원칙 (교과서 64~71쪽)](https://wlfmghzm-dotcom.github.io/sahoe-game/lessons/6-1-2-3.html): 선거 관리 위원회 출동!, 선거 원칙 지킴이
+  - [선거 관리 위원회 출동!](https://wlfmghzm-dotcom.github.io/sahoe-game/games/x2a3.html): A 개념 체험. 선거 관리 위원이 되어 선거 일을 순서대로 놓고, 투표하러 온 사람을 손에 든 것에 맞는 다음 곳으로 안내해요. 대신 투표·여러 장·누굴 찍었는지 말하기처럼 선거 원칙을 어긴 사람은 막고, 표를 세어 당선증을 줘요.
+  - [선거 원칙 지킴이](https://wlfmghzm-dotcom.github.io/sahoe-game/games/x2b3.html): B 떠올리기 연습. 투표하는 모습 카드를 선거 원칙을 지켰어요와 어겼어요 칸에 나눠 담아요.
+- [2-1 우리나라 국가기관 (교과서 75~76쪽)](https://wlfmghzm-dotcom.github.io/sahoe-game/lessons/6-1-2-4.html): 나랏일 안내소, 어느 기관이 할까
+  - [나랏일 안내소](https://wlfmghzm-dotcom.github.io/sahoe-game/games/x2a4.html): A 개념 체험. 나랏일을 부탁하러 온 시민과 사건의 일 조각을 국회·행정부·법원 가운데 그 일을 맡는 건물로 보내요. 법을 만드는 일인지, 법대로 집행하는 일인지, 법에 따라 판결하는 일인지 골라요.
+  - [어느 기관이 할까](https://wlfmghzm-dotcom.github.io/sahoe-game/games/x2b4.html): B 떠올리기 연습. 나랏일 카드를 국회, 행정부, 법원 칸에 나눠 담아요.
+- [2-2 국회에서 하는 일 (교과서 77~79쪽)](https://wlfmghzm-dotcom.github.io/sahoe-game/lessons/6-1-2-5.html): 국회 서류 길, 국회가 하는 일
+  - [국회 서류 길](https://wlfmghzm-dotcom.github.io/sahoe-game/games/x2a5.html): A 개념 체험. 국민 요구·예산안·행정부 일 보고 서류를 다음에 처리할 곳(국회의원·본회의·대통령·행정부·국정 감사)으로 옮겨 새 법, 확정된 예산, 바로잡힌 일로 만들어요. 서류의 지금 모습을 보고 다음 곳을 골라요.
+  - [국회가 하는 일](https://wlfmghzm-dotcom.github.io/sahoe-game/games/x2b5.html): B 떠올리기 연습. 국회가 하는 일 카드를 법 만들기, 나라 예산, 감시·견제 칸에 나눠 담아요.
+- [2-3 행정부에서 하는 일 (교과서 80~82쪽)](https://wlfmghzm-dotcom.github.io/sahoe-game/lessons/6-1-2-6.html): 행정부 조직도, 행정부의 사람들
+  - [행정부 조직도](https://wlfmghzm-dotcom.github.io/sahoe-game/games/x2a6.html): A 개념 체험. 국민의 요청 카드를 행정부 조직도의 알맞은 자리로 보내요. 맡을 행정 각부를 고르고, 여러 부가 함께할 큰일은 국무 회의로, 의논한 일은 대통령(일할 수 없으면 국무총리)에게 올려요.
+  - [행정부의 사람들](https://wlfmghzm-dotcom.github.io/sahoe-game/games/x2b6.html): B 떠올리기 연습. 행정부가 하는 일 카드를 대통령, 국무총리, 행정 각부 칸에 나눠 담아요.
+- [2-4 법원에서 하는 일 (교과서 83~85쪽)](https://wlfmghzm-dotcom.github.io/sahoe-game/lessons/6-1-2-7.html): 억울함 없는 법원, 법원이 하는 일
+  - [억울함 없는 법원](https://wlfmghzm-dotcom.github.io/sahoe-game/games/x2a7.html): A 개념 체험. 법정에서 손해 배상이나 벌금 판결을 책임 있는 쪽에 내리고, 판결이 억울한 사람은 1심 지방 법원 → 2심 고등 법원 → 3심 대법원으로 올려 다시 재판받게 해요. 만족했거나 세 번 재판받은 사람은 재판 끝으로 보내요.
+  - [법원이 하는 일](https://wlfmghzm-dotcom.github.io/sahoe-game/games/x2b7.html): B 떠올리기 연습. 법원 카드를 다툼 해결, 처벌, 공정 재판 칸에 나눠 담아요.
+- [2-5 권력 분립 (교과서 86~90쪽)](https://wlfmghzm-dotcom.github.io/sahoe-game/lessons/6-1-2-8.html): 균형 저울 지킴이, 권력을 나눌까
+  - [균형 저울 지킴이](https://wlfmghzm-dotcom.github.io/sahoe-game/games/x2a8.html): A 개념 체험. 한 기관에 몰린 일을 국회·행정부·법원에 나눠 맡기고, 한 기관이 한 일에는 그 일을 견제하는 다른 기관의 도구를 놓아 가운데 저울 구슬을 균형으로 돌려놓아요. 누가 무엇을 맡고 누가 누구를 견제하는지 골라요.
+  - [권력을 나눌까](https://wlfmghzm-dotcom.github.io/sahoe-game/games/x2b8.html): B 떠올리기 연습. 권력 이야기 카드를 나눠 맡음과 한곳에 몰림 칸에 나눠 담아요.
+- [3-1 미디어란 무엇인가 (교과서 93~94쪽)](https://wlfmghzm-dotcom.github.io/sahoe-game/lessons/6-1-2-9.html): 소식 배달 미디어 고르기, 미디어로 전해요
+  - [소식 배달 미디어 고르기](https://wlfmghzm-dotcom.github.io/sahoe-game/games/x2a9.html): A 개념 체험. 보낼 소식마다 받는 사람, 알리기인지 주고받기인지, 보낼 모양(소리·글·사진·영상)을 보고 전화·신문·방송·SNS 중 알맞은 미디어 카드를 골라 놓아요.
+  - [미디어로 전해요](https://wlfmghzm-dotcom.github.io/sahoe-game/games/x2b9.html): B 떠올리기 연습. 미디어 카드를 글·사진, 영상·소리, 주고받기 칸에 나눠 담아요.
+- [3-2 민주주의에서 미디어의 역할 (교과서 95~100쪽)](https://wlfmghzm-dotcom.github.io/sahoe-game/lessons/6-1-2-10.html): 소식이 바꾸는 세상, 미디어의 역할
+  - [소식이 바꾸는 세상](https://wlfmghzm-dotcom.github.io/sahoe-game/games/x2a10.html): A 개념 체험. 미디어가 되어 사람마다 궁금한 것(무슨 일? 왜 문제야? 어떻게 해?)에 맞는 소식 카드를 골라 알려 줘요. 모두 알게 되면 사람들의 뜻이 모여 결정이 나요. 마지막엔 사람들이 쓴 글을 그 일을 정하는 곳(시청·국회·동물원·정부)에 전해요.
+  - [미디어의 역할](https://wlfmghzm-dotcom.github.io/sahoe-game/games/x2b10.html): B 떠올리기 연습. 미디어 장면 카드를 소식 전달, 문제 알림, 의견 내기 칸에 나눠 담아요.
+- [3-3 미디어 내용 비판적으로 분석하기 (교과서 101~103쪽)](https://wlfmghzm-dotcom.github.io/sahoe-game/lessons/6-1-2-11.html): 소식 탐정, 허위 조작 정보
+  - [소식 탐정](https://wlfmghzm-dotcom.github.io/sahoe-game/games/x2a11.html): A 개념 체험. 소식 카드의 근거·출처·작성자와 날짜를 살펴, 믿을 만한 소식은 친구 대화방에 전하고 허위 조작 정보는 멈춰요. 마지막엔 거짓 소식을 왜 만들었는지 찾아요.
+  - [허위 조작 정보](https://wlfmghzm-dotcom.github.io/sahoe-game/games/x2b11.html): B 떠올리기 연습. 허위 조작 정보 카드를 피해와 생긴 이유 칸에 나눠 담아요.
+- [3-4 미디어를 올바르게 이용하기 (교과서 104~108쪽)](https://wlfmghzm-dotcom.github.io/sahoe-game/lessons/6-1-2-12.html): 균형 잡힌 정보 바구니, 미디어 바르게 쓰기
+  - [균형 잡힌 정보 바구니](https://wlfmghzm-dotcom.github.io/sahoe-game/games/x2a12.html): A 개념 체험. 내 화면의 정보 카드를 저울 바구니에 담아 좋은 점과 아쉬운 점을 고루 채워요. 추천 카드만 담으면 다른 관점이 밀려나고, 전달받은 정보는 확인대에서 먼저 확인해 오보를 걸러요.
+  - [미디어 바르게 쓰기](https://wlfmghzm-dotcom.github.io/sahoe-game/games/x2b12.html): B 떠올리기 연습. 미디어 이용 습관 카드를 좋은 습관과 고칠 습관 칸에 나눠 담아요.
+
+## 6-1 사회 (아이스크림미디어) 3. 지구, 대륙 그리고 국가들
+
+- [1-1 지구본과 세계지도 (교과서 123~125쪽)](https://wlfmghzm-dotcom.github.io/sahoe-game/lessons/6-1-3-1.html): 지구본 탐험대, 지구본일까 세계지도일까
+  - [지구본 탐험대](https://wlfmghzm-dotcom.github.io/sahoe-game/games/x3a1.html): A 개념 체험. 탐험가의 필요를 보고 지구본과 세계지도 중 알맞은 자료를 건네요. 이어서 세계지도에서 커 보이는 땅과 길이 같아 보이는 길 가운데 진짜로 더 넓고 먼 쪽을 골라 메달을 걸어요.
+  - [지구본일까 세계지도일까](https://wlfmghzm-dotcom.github.io/sahoe-game/games/x3b1.html): B 떠올리기 연습. 세계를 나타내는 자료의 특징 카드를 지구본과 세계지도 칸에 나눠 담아요.
+- [1-2 디지털 영상 지도 (교과서 126~129쪽)](https://wlfmghzm-dotcom.github.io/sahoe-game/lessons/6-1-3-2.html): 영상 지도 탐험대, 세 가지 세계 자료
+  - [영상 지도 탐험대](https://wlfmghzm-dotcom.github.io/sahoe-game/games/x3a2.html): A 개념 체험. 디지털 영상 지도로 세계 곳곳을 찾아요. 물음마다 지구·나라·장소·거리 보기 중 알맞은 보기로 확대·축소하고, 지도에서 찾은 답을 탐험 노트에 넣어요.
+  - [세 가지 세계 자료](https://wlfmghzm-dotcom.github.io/sahoe-game/games/x3b2.html): B 떠올리기 연습. 특징 카드를 디지털 영상 지도·지구본·세계지도 칸에 나눠 담아요.
+- [1-3 위도와 경도 (교과서 130~133쪽)](https://wlfmghzm-dotcom.github.io/sahoe-game/lessons/6-1-3-3.html): 위도·경도 항해사, 위도일까 경도일까
+  - [위도·경도 항해사](https://wlfmghzm-dotcom.github.io/sahoe-game/games/x3a3.html): A 개념 체험. 깃발에 적힌 위도·경도를 보고 배를 알맞은 부표로 보내요. 적도 북쪽·남쪽, 본초 자오선 동쪽·서쪽을 가리고, 마지막엔 경도가 다른 낮인 항구로 일을 넘겨 시차를 알아봐요.
+  - [위도일까 경도일까](https://wlfmghzm-dotcom.github.io/sahoe-game/games/x3b3.html): B 떠올리기 연습. 설명 카드를 위도와 경도 칸에 나눠 담아요.
+- [1-4 위도와 경도로 위치 표현하기 (교과서 134~135쪽)](https://wlfmghzm-dotcom.github.io/sahoe-game/lessons/6-1-3-4.html): 비행 구조대, 동경일까 서경일까
+  - [비행 구조대](https://wlfmghzm-dotcom.github.io/sahoe-game/games/x3a4.html): A 개념 체험. 무전기로 온 구조 요청의 위도·경도를 지도 눈금에서 읽고 구조 비행기를 알맞은 신호로 보내요. 마지막에는 찾은 지점의 위치를 위도와 경도로 써서 알려요.
+  - [동경일까 서경일까](https://wlfmghzm-dotcom.github.io/sahoe-game/games/x3b4.html): B 떠올리기 연습. 나라 카드를 본초 자오선의 동쪽(동경)과 서쪽(서경) 칸에 나눠 담아요.
+- [2-1 세계의 대륙과 대양 (교과서 139~140쪽)](https://wlfmghzm-dotcom.github.io/sahoe-game/lessons/6-1-3-5.html): 대륙과 대양 탐험선, 대륙일까 대양일까
+  - [대륙과 대양 탐험선](https://wlfmghzm-dotcom.github.io/sahoe-game/games/x3a5.html): A 개념 체험. 태평양이 가운데인 세계지도에 대륙 7개·대양 5개 이름표를 붙이고, 배 카드를 건널 바다에 놓아 다른 대륙으로 보내요. 어느 대양이 어느 대륙 사이에 있는지 골라요.
+  - [대륙일까 대양일까](https://wlfmghzm-dotcom.github.io/sahoe-game/games/x3b5.html): B 떠올리기 연습. 이름 카드를 대륙과 대양 칸에 나눠 담아요.
+- [2-2 아시아와 오세아니아의 여러 나라 (교과서 141~144쪽)](https://wlfmghzm-dotcom.github.io/sahoe-game/lessons/6-1-3-6.html): 나라 모양 탐정, 아시아일까 오세아니아일까
+  - [나라 모양 탐정](https://wlfmghzm-dotcom.github.io/sahoe-game/games/x3a6.html): A 개념 체험. 6-1 사회 3단원 「아시아와 오세아니아의 여러 나라」 수업용 게임. 세계지도에서 이름이 가려진 나라의 영토 모양을 보고 섬나라·바다 없는 나라·반도 카드와 모양 단서 카드를 알맞은 나라에 놓아요.
+  - [아시아일까 오세아니아일까](https://wlfmghzm-dotcom.github.io/sahoe-game/games/x3b6.html): B 떠올리기 연습. 나라 카드를 아시아와 오세아니아 칸에 나눠 담아요.
+- [2-3 유럽과 아프리카의 여러 나라 (교과서 146~149쪽)](https://wlfmghzm-dotcom.github.io/sahoe-game/lessons/6-1-3-7.html): 국경 넘는 택배 트럭, 유럽일까 아프리카일까
+  - [국경 넘는 택배 트럭](https://wlfmghzm-dotcom.github.io/sahoe-game/games/x3a7.html): A 개념 체험. 택배 트럭을 국경을 맞댄 이웃 나라로 한 칸씩 끌어 유럽과 아프리카의 깃발 나라까지 배달해요. 기름통이 모자라니 지도에서 맞닿은 나라를 읽어 가장 짧은 길을 고르고, 산마리노·바티칸 시국·레소토는 둘러싼 나라를 지나야 해요.
+  - [유럽일까 아프리카일까](https://wlfmghzm-dotcom.github.io/sahoe-game/games/x3b7.html): B 떠올리기 연습. 나라 카드를 유럽과 아프리카 칸에 나눠 담아요.
+- [2-4 북아메리카와 남아메리카의 여러 나라 (교과서 150~152쪽)](https://wlfmghzm-dotcom.github.io/sahoe-game/lessons/6-1-3-8.html): 단서 깃발 탐험대, 북아메리카일까 남아메리카일까
+  - [단서 깃발 탐험대](https://wlfmghzm-dotcom.github.io/sahoe-game/games/x3a8.html): A 개념 체험. 단서 카드(바다 없음·태평양·가장 넓음·브라질과 닿음·영토 모양)를 보고 북아메리카·남아메리카 지도에서 맞는 나라를 찾아 깃발을 꽂아요. 맞는 나라가 없으면 '없어요' 상자에 넣어요.
+  - [북아메리카일까 남아메리카일까](https://wlfmghzm-dotcom.github.io/sahoe-game/games/x3b8.html): B 떠올리기 연습. 나라 카드를 북아메리카와 남아메리카 칸에 나눠 담아요.
+
 ## 5-2 과학 (아이스크림미디어) 3. 열과 우리 생활
 
 - [주제 1 온도계로 물체의 온도를 측정하라! (교과서 62~63쪽)](https://wlfmghzm-dotcom.github.io/sahoe-game/lessons/sci-5-2-3-1.html): 온도 탐정, 어떤 온도계로 잴까
